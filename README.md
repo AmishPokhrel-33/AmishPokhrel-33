@@ -15,9 +15,9 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | PHP, Python, JavaScript, HTML5, CSS3 |
+| **Languages** | C, Python, JavaScript, HTML5, CSS3 |
 | **Frontend & UI** | React, Vite, Bootstrap, Tailwind CSS |
-| **Backend & Databases** | MySQL, Node.js, Vanilla PHP |
+| **Backend & Databases** | MySQL, Node.js,Express |
 | **Tools & Version Control** | Git, GitHub, XAMPP, VS Code |
 
 ---
