@@ -37,7 +37,7 @@
 ### 🤝 Connect with Me
 
 <p>
-  <a href="https://github.com/Amishpokhrel" target="_blank">
+  <a href="https://github.com/Amishpokhrel-33" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:your-email@example.com" target="_blank">
